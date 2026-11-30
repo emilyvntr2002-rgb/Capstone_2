@@ -7,8 +7,8 @@ other products.
 
 ## Sales Territories
 This analysis compares:
-- South Carolina – South Region
-- New York – East Region
+- Florida – South Region
+- Texas – South Region
 
 ## Project Objectives
 - Analyze monthly sales revenue.
