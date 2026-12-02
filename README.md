@@ -51,4 +51,5 @@ Based on the analysis, the following strategies are recommended:
 - GitHub
 
 ## Project Notebook
-The `ventura_sales_analysis.ipynb` notebook contains the Python code, analysis, visualizations, and findings for this project.
+
+[View the EmporiUm Business Analysis Notebook](ventura_sales_analysis.ipynb)
