@@ -53,3 +53,10 @@ Based on the analysis, the following strategies are recommended:
 ## Project Notebook
 
 [View the EmporiUm Business Analysis Notebook](ventura_sales_analysis.ipynb)
+
+
+## 10-Minute Project Demonstration
+
+[Watch my EmporiUm Business Analysis Project Demonstration] 
+(https://drive.google.com/file/d/1ToQ51VjCByEI_weI437ssUELyIudEjQF/view?usp=sharing)
+
