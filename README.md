@@ -10,6 +10,19 @@ This analysis compares two territories within the South Region:
 - Florida
 - Texas
 
+## Data Sources
+
+This project uses five CSV files provided for the EmporiUm Business Analysis capstone:
+
+1. [StoreSales.csv](StoreSales.csv) – Contains sales transaction records, including transaction dates, store IDs, product numbers, and sale amounts.
+2. [StoreDetail.csv](StoreDetail.csv) – Contains store information, including store locations, states, and territory managers.
+3. [Products.csv](Products.csv) – Contains product details used to analyze sales by product.
+4. [ProductCategories.csv](ProductCategories.csv) – Contains product category and subcategory information.
+5. [customer_list.csv](customer_list.csv) – Contains customer information used to identify top customers through rewards program IDs.
+
+These datasets were imported into Python using Pandas and combined as needed to analyze Florida and Texas sales performance.
+
+
 ## Project Objectives
 - Identify territory managers and store locations.
 - Analyze monthly sales revenue.
