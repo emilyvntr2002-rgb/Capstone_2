@@ -67,6 +67,10 @@ Based on the analysis, the following strategies are recommended:
 
 [View the EmporiUm Business Analysis Notebook](ventura_sales_analysis.ipynb)
 
+## 5-Minute Classroom Presentation
+
+[View My EmporiUm Classroom Presentation](Capstone2%20Presentation.pptx)
+
 
 ## 10-Minute Project Demonstration
 
